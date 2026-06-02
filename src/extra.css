@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  font-family: 'Outfit', sans-serif;
+  background: var(--bg-gradient);
+  color: var(--text-main);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.table-row-hover:hover {
+  background: #f8fafc !important;
+}
+
+button:hover {
+  background: rgba(0,0,0,0.05); /* Cho các nút icon */
+}
